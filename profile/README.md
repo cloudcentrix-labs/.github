@@ -15,6 +15,12 @@ Every repository is small enough to read in one sitting, runs or validates in CI
 | [snowflake-platform-foundations](https://github.com/cloudcentrix-labs/snowflake-platform-foundations) | An account baseline: role hierarchy, warehouse sizing, zero-copy dev refreshes, DCM Projects and AI gateway governance |
 | [snowflake-data-pipelines](https://github.com/cloudcentrix-labs/snowflake-data-pipelines) | Ingestion with COPY and Snowpipe, error tables that keep the rows a load rejects, dynamic table chains using adaptive refresh, and semantic view materializations |
 
+## Our stack
+
+![AWS](https://img.shields.io/badge/AWS-060606?style=flat-square) ![Snowflake](https://img.shields.io/badge/Snowflake-060606?style=flat-square&logo=snowflake&logoColor=white) ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-060606?style=flat-square&logo=apachespark&logoColor=white) ![Apache Iceberg](https://img.shields.io/badge/Apache%20Iceberg-060606?style=flat-square) ![dbt](https://img.shields.io/badge/dbt-060606?style=flat-square) ![Databricks](https://img.shields.io/badge/Databricks-060606?style=flat-square&logo=databricks&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-060606?style=flat-square&logo=streamlit&logoColor=white) ![Python](https://img.shields.io/badge/Python-060606?style=flat-square&logo=python&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-060606?style=flat-square&logo=terraform&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-060606?style=flat-square&logo=githubactions&logoColor=white)
+
+The same tools we use on client platforms, and the ones these repositories are built with.
+
 ## Read the thinking behind them
 
 Each repository links to the article it accompanies on the [Cloudcentrix blog](https://cloudcentrix.co.za/blog).
