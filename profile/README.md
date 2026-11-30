@@ -13,7 +13,7 @@ Every repository is small enough to read in one sitting, runs or validates in CI
 | [streamlit-snowflake-embed](https://github.com/cloudcentrix-labs/streamlit-snowflake-embed) | A Streamlit in Snowflake app and the server-side flow for embedding it in your own pages |
 | [aws-terraform-foundations](https://github.com/cloudcentrix-labs/aws-terraform-foundations) | Terraform modules for remote state, an S3 data lake and cost guardrails on AWS |
 | [snowflake-platform-foundations](https://github.com/cloudcentrix-labs/snowflake-platform-foundations) | An account baseline: role hierarchy, warehouse sizing, zero-copy dev refreshes, DCM Projects and AI gateway governance |
-| [snowflake-data-pipelines](https://github.com/cloudcentrix-labs/snowflake-data-pipelines) | Ingestion with COPY and Snowpipe, and dynamic table chains using adaptive refresh |
+| [snowflake-data-pipelines](https://github.com/cloudcentrix-labs/snowflake-data-pipelines) | Ingestion with COPY and Snowpipe, error tables that keep the rows a load rejects, dynamic table chains using adaptive refresh, and semantic view materializations |
 
 ## Read the thinking behind them
 
